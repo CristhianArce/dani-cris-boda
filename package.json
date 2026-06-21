@@ -1,0 +1,17 @@
+{
+  "name": "dani-cris-boda",
+  "version": "1.0.0",
+  "description": "Invitación digital de boda de Cristhian y Daniela",
+  "type": "module",
+  "scripts": {
+    "test": "vitest --run",
+    "test:watch": "vitest",
+    "coverage": "vitest run --coverage"
+  },
+  "devDependencies": {
+    "vitest": "^1.6.0",
+    "@vitest/coverage-v8": "^1.6.0",
+    "fast-check": "^3.19.0",
+    "jsdom": "^24.1.0"
+  }
+}
